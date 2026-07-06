@@ -1,0 +1,25 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.MyPetshop" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/green_dark</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorPrimaryContainer">@color/green_surface</item>
+        <item name="colorOnPrimaryContainer">@color/green_darkest</item>
+        <item name="colorSecondary">@color/teal_accent</item>
+        <item name="colorOnSecondary">@android:color/white</item>
+        <item name="colorSecondaryContainer">@color/teal_surface</item>
+        <item name="colorError">@color/danger</item>
+        <item name="colorSurface">@android:color/white</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+        <item name="android:windowBackground">@color/background_soft</item>
+        <item name="android:statusBarColor">@color/background_soft</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <style name="Theme.MyPetshop" parent="Base.Theme.MyPetshop" />
+
+    <style name="Widget.MyPetshop.BottomNav.ActiveIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/green_surface</item>
+        <item name="marginHorizontal">18dp</item>
+    </style>
+</resources>

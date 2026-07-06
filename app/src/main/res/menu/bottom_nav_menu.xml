@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/menu_stok"
+        android:icon="@drawable/ic_stok"
+        android:title="Stok" />
+    <item
+        android:id="@+id/menu_grooming"
+        android:icon="@drawable/ic_grooming"
+        android:title="Grooming" />
+
+    <item
+        android:id="@+id/menu_placeholder"
+        android:title=""
+        android:enabled="false" />
+
+    <item
+        android:id="@+id/menu_pethotel"
+        android:icon="@drawable/ic_pethotel"
+        android:title="Pet Hotel" />
+    <item
+        android:id="@+id/menu_laporan"
+        android:icon="@drawable/ic_laporan"
+        android:title="Laporan" />
+</menu>

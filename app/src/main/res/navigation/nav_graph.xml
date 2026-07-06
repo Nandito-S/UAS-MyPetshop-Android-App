@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/dashboardFragment">
+
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.mypetshop.ui.dashboard.DashboardFragment"
+        android:label="Dashboard"
+        tools:layout="@layout/fragment_dashboard" />
+
+    <fragment
+        android:id="@+id/stokFragment"
+        android:name="com.mypetshop.ui.stok.StokFragment"
+        android:label="Stok"
+        tools:layout="@layout/fragment_stok" />
+
+    <fragment
+        android:id="@+id/groomingFragment"
+        android:name="com.mypetshop.ui.grooming.GroomingFragment"
+        android:label="Grooming"
+        tools:layout="@layout/fragment_grooming" />
+
+    <fragment
+        android:id="@+id/pethotelFragment"
+        android:name="com.mypetshop.ui.pethotel.PethotelFragment"
+        android:label="Pet Hotel"
+        tools:layout="@layout/fragment_pethotel" />
+
+    <fragment
+        android:id="@+id/laporanFragment"
+        android:name="com.mypetshop.ui.laporan.LaporanFragment"
+        android:label="Laporan"
+        tools:layout="@layout/fragment_laporan" />
+
+</navigation>

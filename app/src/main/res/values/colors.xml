@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+
+    <color name="brand_green">#81C784</color>
+    <color name="green_dark">#43A047</color>
+    <color name="green_accent">#4CAF50</color>
+    <color name="green_darker">#2E7D32</color>
+    <color name="green_darkest">#1B5E20</color>
+    <color name="green_surface">#E8F5E9</color>
+    <color name="teal_accent">#00897B</color>
+    <color name="teal_dark">#004D40</color>
+    <color name="teal_desc">#00796B</color>
+    <color name="teal_darker">#00695C</color>
+    <color name="teal_surface">#E0F2F1</color>
+    <color name="purple_accent">#7E57C2</color>
+    <color name="purple_dark">#4A148C</color>
+    <color name="purple_surface">#EDE7F6</color>
+    <color name="blue_accent">#2196F3</color>
+    <color name="blue_surface">#E3F2FD</color>
+
+    <color name="text_primary">#2D3A3A</color>
+    <color name="text_secondary">#7A8B8B</color>
+    <color name="slate">#455A64</color>
+    <color name="slate_dark">#263238</color>
+    <color name="hint_gray">#B0BEC5</color>
+    <color name="outline_light">#E0E5E4</color>
+    <color name="background_soft">#F4F7F6</color>
+    <color name="surface_variant">#ECEFF1</color>
+
+    <color name="danger">#D32F2F</color>
+    <color name="danger_light">#EF5350</color>
+    <color name="danger_soft">#E57373</color>
+    <color name="danger_text">#E53935</color>
+    <color name="danger_dark">#C62828</color>
+    <color name="danger_surface">#FFEBEE</color>
+</resources>
